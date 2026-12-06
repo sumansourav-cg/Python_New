@@ -78,3 +78,20 @@
 # print(s)
 
 
+# To take input in a matrix
+
+# row=int(input("enter no of row:-"))
+# col=int(input("enter no of colomn:-"))
+# matrix=[]
+
+# for i in range(row):
+#     lst=[]
+#     for j in range(col):
+#         items=int(input(f"Enter the items for {i,j}"))
+#         lst.append(items)
+#     matrix.append(lst)
+
+# for i in range(row):
+#     # for j in range(col):
+#     print(matrix[i])
+#     print() 
