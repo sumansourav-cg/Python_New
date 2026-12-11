@@ -66,4 +66,13 @@
 # total=sum(items.values())
 # print(total)
 
-
+# students={"sales":["Asha","Ravi"], "Tech":["Meena","Ravi"]}
+# output={}
+# for key,value in students.items():
+#     for name in value:
+#         if name not  in output:
+#             output[name]=key  
+#         output[name].append(key)
+# for key,value in sorted(output.items()):
+#     print(key,end="")   
+       
